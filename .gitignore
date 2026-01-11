@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+# Training Data
+src/data/
+src/faiss_store
+# Virtual environments
+.venv
+
+.env
